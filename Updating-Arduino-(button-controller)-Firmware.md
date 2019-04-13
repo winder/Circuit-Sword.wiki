@@ -26,7 +26,7 @@ Note that you must reboot afterwards for all changes to take effect.
 To connect to the PC, you need to:
 
 1. Turn off and unplug USB from Circuit Sword
-2. Set the [config switches](https://github.com/kiteretro/Circuit-Sword/wiki/Configuration-Switches) to "HUB-PASSTHRU" and "PROG-EN"
+2. Set the [config switches](https://github.com/winder/Circuit-Sword/wiki/Configuration-Switches) to "HUB-PASSTHRU" and "PROG-EN"
 3. Plug in USB cable to PC and Circuit Sword
 4. Turn the Circuit Sword on using the power switch
 

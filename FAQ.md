@@ -49,7 +49,7 @@ A: Yes! I test and package all of my items by hand before shipping them.
 
 ***
 ### Q: Do you have a beginner's guide to setting up the Circuit Sword? Is there customer support?
-A: A step-by-step guide to setting up the Circuit Sword can be found [HERE](https://github.com/kiteretro/Circuit-Sword/wiki/Step-by-Step-Build). The best place to go for Circuit Sword customer support is my [sudomod support forum](https://www.sudomod.com/forum/viewforum.php?f=51&sid=ef2d5c6a9a589e15c50656075e6e7359).
+A: A step-by-step guide to setting up the Circuit Sword can be found [HERE](https://github.com/winder/Circuit-Sword/wiki/Step-by-Step-Build). The best place to go for Circuit Sword customer support is my [sudomod support forum](https://www.sudomod.com/forum/viewforum.php?f=51&sid=ef2d5c6a9a589e15c50656075e6e7359).
 
 ***
 ### Q: Can I buy you a coffee?

@@ -79,5 +79,5 @@ Using epoxy is the best way to fit and secure the screen.
 
 ## Font Size
 
-By default, CSO [sets a small console font size](https://github.com/kiteretro/Circuit-Sword/blob/master/settings/config-cs.txt#L18) at startup.  This is difficult to read with the 640x480 screen.
+By default, CSO [sets a small console font size](https://github.com/winder/Circuit-Sword/blob/master/settings/config-cs.txt#L18) at startup.  This is difficult to read with the 640x480 screen.
 To use the default system defined font, comment out the `STARTUPEXEC` line in `/boot/config-cs.txt`.

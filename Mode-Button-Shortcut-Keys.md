@@ -26,7 +26,7 @@ To set it up, first 'configure gamepad' from the main menu. Enter everything as 
 Now when you are using it, do "MODE + R1" and now the DPAD will act as the the second joystick.
 
 # New Style HUD
-As of version [v1.3.0](https://github.com/kiteretro/Circuit-Sword/releases/tag/v1.3.0) there has been a much improved battery icon HUD implemented. The new HUD features a number of improvements:
+As of version [v1.3.0](https://github.com/winder/Circuit-Sword/releases/tag/v1.3.0) there has been a much improved battery icon HUD implemented. The new HUD features a number of improvements:
 * Faster update rate
 * Helpful overlay shown when MODE button is held down (showing which keys do what and including useful stats)
 * On screen keyboard (for entering wifi passwords or in menus where you need the 'ESC' key or something)

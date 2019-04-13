@@ -17,7 +17,7 @@ By default the Arduino waits for combo key input, and adjusts it's internal valu
 In order to ENABLE to analog volume pot, you must do:
 
 ### New method to enable
-1. Follow instructions here: https://github.com/kiteretro/Circuit-Sword/wiki/Configuring-the-software-without-flashing-the-arduino and select the menu option to "toggle analog volume" so that it shows "1" on the status.
+1. Follow instructions here: https://github.com/winder/Circuit-Sword/wiki/Configuring-the-software-without-flashing-the-arduino and select the menu option to "toggle analog volume" so that it shows "1" on the status.
 
 ### Old method to enable
 <details>

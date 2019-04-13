@@ -28,7 +28,7 @@ The first thing we should do is check that the board is safe and powers up witho
 2. The 'PG' RED LED should be lit (to the right of the battery connector)
 3. Press and hold the 'power button' which is located to the RIGHT of the battery connector
 
-A lot of LEDs should come on at this point (see [here](https://github.com/kiteretro/Circuit-Sword/wiki/Circuit-Sword-Original-V1.1E#all-leds) for more information on which LED shows what). As soon as you release the button it should all power off again. The most important LEDs are the 5x power LEDs right below the compute module connector. Those show that all voltage rails are working. If any one of those 5x LEDs are out, contact the forum/email for support.
+A lot of LEDs should come on at this point (see [here](https://github.com/winder/Circuit-Sword/wiki/Circuit-Sword-Original-V1.1E#all-leds) for more information on which LED shows what). As soon as you release the button it should all power off again. The most important LEDs are the 5x power LEDs right below the compute module connector. Those show that all voltage rails are working. If any one of those 5x LEDs are out, contact the forum/email for support.
 
 4. Unplug USB cable, and plug in battery
 5. Plug in USB cable
@@ -39,12 +39,12 @@ Now that basic power looks good, you can proceed to insert the Compute Module in
 
 7. Place kapton tape OVER the green WiFi module. Use a few layers. The backboard MIGHT come in to contact with it and cause WiFi to stop working.
 8. Insert Compute Module into holder, and connect up the FPC and back board as shown below.
-9. Insert a pre-imaged SD card into the SD slot (click [here](https://github.com/kiteretro/Circuit-Sword/wiki/Flashing-Software-onto-the-Compute-Module) for how-to)
+9. Insert a pre-imaged SD card into the SD slot (click [here](https://github.com/winder/Circuit-Sword/wiki/Flashing-Software-onto-the-Compute-Module) for how-to)
 10. Insert the LCD into the LCD connector (NOTE: Be very careful with the LCD connector, you do not want to pull hard on it otherwise it will break the delicate plastic tabs). The connector has a black plastic 'drawer' which slides out about 1-2mm, using two hands and using your finger nails you can pull them both down at the same time. Alternatively using a small hard plastic pointer you can gently pry them out. You can then insert the ribbon as far as it'll go, and then in a pinching move pull the drawer back to lock the ribbon in.
 11. Insert the ribbon into the BACK BOARD FIRST (blue side always points up), and then plug in to the Circuit Sword (again, blue side up). The first time you insert the ribbon may be a little harder than subsequent times, just be careful and don't force it in. The connector has a small black tab, this lifts up as pictured below.
 12. Plug in battery and/or USB cable
 
-_Note that the [heatsink and fan](https://github.com/kiteretro/Circuit-Sword/wiki/Fan-and-Heatsink) aren't required for the first boot testing. Nothing bad will happen without them._
+_Note that the [heatsink and fan](https://github.com/winder/Circuit-Sword/wiki/Fan-and-Heatsink) aren't required for the first boot testing. Nothing bad will happen without them._
 Connect like so:
 
 [[images/CSO/CSO_V1.1E_BASIC_CONNECTIONS.jpg]]

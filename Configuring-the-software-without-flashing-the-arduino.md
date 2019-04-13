@@ -1,5 +1,5 @@
 # Overview
-As of the software release [v1.2.0](https://github.com/kiteretro/Circuit-Sword/releases/tag/v1.2.0), there is a new script in the `Circuit-Sword` directory that allows the following:
+As of the software release [v1.2.0](https://github.com/winder/Circuit-Sword/releases/tag/v1.2.0), there is a new script in the `Circuit-Sword` directory that allows the following:
 
 * Calibrate joystick
 * Enable/disable joystick 1 or 2
@@ -8,7 +8,7 @@ As of the software release [v1.2.0](https://github.com/kiteretro/Circuit-Sword/r
 * Show status report
 
 # Update Arduino code
-If you are using the Circuit-Sword with hardware revision V1.1E, you will need to [update the arduino code](https://github.com/kiteretro/Circuit-Sword/wiki/Updating-Arduino-(button-controller)-Firmware#via-the-raspberry-pi). If you are running 1.2A or above, no update needed.
+If you are using the Circuit-Sword with hardware revision V1.1E, you will need to [update the arduino code](https://github.com/winder/Circuit-Sword/wiki/Updating-Arduino-(button-controller)-Firmware#via-the-raspberry-pi). If you are running 1.2A or above, no update needed.
 
 # Running
 Enable SSH, and SSH in to the Circuit-Sword (raspberry pi) and run the following:
